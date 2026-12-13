@@ -57,11 +57,9 @@ Before you begin, ensure you have the following software installed and configure
 Open your terminal and clone the project repository:
 
 ```bash
-git clone https://github.com/your-username/autograder-plus.git
+git clone https://github.com/VARMA-0407/autograder-plus.git
 cd autograder-plus
 ```
-
-*(Replace `your-username/autograder-plus.git` with your actual repository URL.)*
 
 ### Step 3: Set Up the Python Environment
 
